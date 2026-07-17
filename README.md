@@ -1,5 +1,2 @@
-# Operating System Factory
-or
-# Open Source Factory
-
+# Ochestration Software Factory
 Building the future of software factories
