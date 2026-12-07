@@ -7,13 +7,14 @@
 
 Building the verification layer for agentic engineering.
 
-## Projects
+## HAR
 
-- **[HAR](https://github.com/os-factory/har)**. The open verification harness for agentic engineering. Every coding agent runs in its own isolated worktree, with deterministic validation, verifiable proof and full observability.
-- **[Factory Commits](https://github.com/os-factory/factory-commits)**. Git history that proves what your agents did. An open convention built on git trailers, git notes and in-toto attestations.
+The open verification harness for agentic engineering. Every coding agent runs in its own isolated worktree, with deterministic validation, verifiable proof and full observability.
 
-## Get in touch
+[Repository](https://github.com/os-factory/har) · [Docs](https://harproject.dev) · [Discussions](https://github.com/os-factory/har/discussions) · [Report a vulnerability](https://github.com/os-factory/har/security/advisories/new)
 
-- Read the docs at [harproject.dev](https://harproject.dev)
-- Ask questions and share ideas in [HAR Discussions](https://github.com/os-factory/har/discussions)
-- Follow releases on the [HAR blog](https://harproject.dev/blog/)
+## Factory Commits
+
+Git history that proves what your agents did. An open convention built on git trailers, git notes and in-toto attestations.
+
+[Repository](https://github.com/os-factory/factory-commits) · [Specification](https://github.com/os-factory/factory-commits/blob/main/SPEC.md) · [Discussions](https://github.com/os-factory/factory-commits/discussions)
